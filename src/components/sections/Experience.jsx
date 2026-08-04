@@ -9,7 +9,7 @@ export default function Experience() {
       <div className="section-container">
         <SectionHeader
           label="Professional Experience"
-          title="Work history"
+          title="Professional Experience"
           subtitle="Enterprise experience that shaped my approach to problem-solving, collaboration and delivery."
         />
 
