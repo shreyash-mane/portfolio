@@ -207,6 +207,39 @@ export const projects = [
 
 export const experience = [
   {
+    id: 'mercor-artifacts',
+    company: 'Mercor',
+    role: 'Artifacts Evaluator — Software / AI / IT / Data',
+    period: 'Aug 2026 – Present',
+    location: 'United Kingdom · Remote',
+    logo: null,
+    highlights: [
+      'Review, assess and provide structured feedback on domain-specific professional documents, ensuring quality, accuracy and relevance',
+      'Score artifacts against structured evaluation guidelines with consistent attention to detail',
+      'Assess product management artifacts — roadmaps, PRDs and product launch / experiment readiness',
+      'Evaluate data analysis outputs, quantitative readouts and BI / performance reporting',
+      'Review incident management, reliability / SRE and software engineering documentation',
+      'Cover cybersecurity / IT GRC and data quality / CRM operations artifacts',
+    ],
+    skills: ['Document Analysis', 'Structured Feedback', 'Evaluation Guidelines', 'Technical Writing', 'Data Analysis', 'Excel', 'PowerPoint', 'Word'],
+  },
+  {
+    id: 'mercor',
+    company: 'Mercor',
+    role: 'Computational STEM Master',
+    period: 'May 2026 – Present',
+    location: 'United Kingdom · Remote',
+    logo: null,
+    highlights: [
+      'Designed and reviewed mathematical reasoning tasks to evaluate the capabilities of frontier AI models',
+      'Developed robust evaluation scenarios with comprehensive validation cases to assess model reasoning, correctness and reliability',
+      'Reviewed task specifications and implementations to ensure evaluation quality, consistency and adherence to project standards',
+      'Analysed AI model performance across complex reasoning tasks and provided structured feedback to improve benchmarking and evaluation quality',
+      'Collaborated on the development of high-quality AI evaluation workflows for advanced reasoning systems',
+    ],
+    skills: ['LLM Evaluation', 'Mathematical Reasoning', 'Benchmarking', 'Machine Learning', 'Technical Review', 'GitHub'],
+  },
+  {
     id: 'dell',
     company: 'Dell Technologies',
     role: 'Senior Technician',
