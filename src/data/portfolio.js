@@ -207,10 +207,24 @@ export const projects = [
 
 export const experience = [
   {
+    id: 'mercor-scoping',
+    company: 'Mercor',
+    role: 'Scoping Expert — Materials Science & Engineering',
+    period: 'Aug 2026 – Present',
+    location: 'United Kingdom · Remote',
+    logo: null,
+    highlights: [
+      'Design realistic materials-science and engineering tasks that test how well frontier AI models perform real expert-level work, each built from a prompt, a supporting data room and a grading scheme',
+      'Run each task against the model, analyse where its reasoning holds up or breaks down, and iteratively tighten the task until the model can no longer reason through it cleanly',
+      'Develop objective grading criteria that assess correctness, technical rigour and domain accuracy, ensuring tasks are reproducible and meet project quality standards',
+    ],
+    skills: ['LLM Evaluation', 'Task Design', 'Grading Criteria', 'Materials Science', 'Engineering', 'Frontier AI Models'],
+  },
+  {
     id: 'mercor-artifacts',
     company: 'Mercor',
     role: 'Artifacts Evaluator — Software / AI / IT / Data',
-    period: 'Aug 2026 – Present',
+    period: 'Aug 2026 – Sep 2026',
     location: 'United Kingdom · Remote',
     logo: null,
     highlights: [
