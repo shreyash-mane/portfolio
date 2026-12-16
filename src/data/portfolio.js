@@ -209,7 +209,7 @@ export const experience = [
   {
     id: 'mercor-ai-ml-research',
     company: 'Mercor',
-    role: 'AI/ML Research Engineer (Contract) — Engineering Design, Scientific Computing & LLM Evaluation',
+    role: 'AI/ML Research Engineer — Engineering Design, Scientific Computing & LLM Evaluation',
     period: 'Oct 2026 – Present',
     location: 'United Kingdom · Remote',
     logo: null,
