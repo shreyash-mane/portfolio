@@ -259,7 +259,7 @@ export const experience = [
     id: 'mercor',
     company: 'Mercor',
     role: 'Computational STEM Master',
-    period: 'May 2026 – Present',
+    period: 'May 2026 – Sep 2026',
     location: 'United Kingdom · Remote',
     logo: null,
     highlights: [
