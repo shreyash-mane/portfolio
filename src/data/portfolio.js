@@ -207,6 +207,24 @@ export const projects = [
 
 export const experience = [
   {
+    id: 'mercor-ai-ml-research',
+    company: 'Mercor',
+    role: 'AI/ML Research Engineer (Contract) — Engineering Design, Scientific Computing & LLM Evaluation',
+    period: 'Oct 2026 – Present',
+    location: 'United Kingdom · Remote',
+    logo: null,
+    highlights: [
+      'Designed and developed complex simulation-based engineering benchmarks across Chemical Engineering, Marine Engineering, Aerospace Engineering, and Materials Characterisation',
+      'Developed computational models and real-world engineering scenarios to evaluate advanced LLMs on scientific reasoning, engineering design, and multi-objective optimisation',
+      'Implemented automated evaluation frameworks incorporating physics-based constraints, numerical validation, hard scoring gates, and partial-credit mechanisms',
+      'Conducted technical research involving engineering standards, scientific literature, material properties, and characterisation techniques to ensure domain-specific accuracy',
+      'Performed statistical analysis of model performance, benchmark difficulty, reasoning capabilities, and failure patterns',
+      'Identified simulator vulnerabilities, evaluation loopholes, and reward-hacking behaviours to enhance AI evaluation reliability and robustness',
+      'Refined simulation environments and grading algorithms to ensure reproducible and scientifically valid model assessments',
+    ],
+    skills: ['Python', 'Large Language Models (LLMs)', 'Scientific Computing', 'Engineering Simulation', 'Numerical Optimisation', 'Benchmark Development', 'Statistical Analysis', 'Automated Evaluation', 'Materials Characterisation', 'Git'],
+  },
+  {
     id: 'mercor-scoping',
     company: 'Mercor',
     role: 'Scoping Expert — Materials Science & Engineering',
